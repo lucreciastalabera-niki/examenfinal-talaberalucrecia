@@ -1,8 +1,8 @@
 # Datos del estudiante
 
 - **Apellido y nombre:**
-- GALVAN, HUGO
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
-- **Consigna que desarrollo:** `consignas/` + nombre del archivo
+- Talaera Lucrecia Soledad
+- **Tecnicatura:** (Administración de Empresas)
+- **Cohorte / turno:*Intensivo*
+- **Fecha:*05/12/2026*
+- **Consigna que desarrollo:** `costos y punto de equilibrio `
